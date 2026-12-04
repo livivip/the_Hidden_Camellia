@@ -99,7 +99,7 @@ html, body {
     border-radius: 6px;
     cursor: pointer;
     z-index: 10;
-    outline: 2px solid red;
+    /*outline: 2px solid red; */
   }
   
   #linkBtn:hover {
@@ -153,7 +153,7 @@ html, body {
     border-radius: 6px;
     cursor: pointer;
     z-index: 10;
-    outline: 2px solid red;   /* temporary: delete once it lines up */
+    /*outline: 2px solid red;   /* temporary: delete once it lines up */
   }
   
   #linkBtn:hover {
