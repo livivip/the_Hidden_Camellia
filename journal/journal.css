@@ -38,7 +38,7 @@ body {
   }
 
 #corner {
-    outline: 3px solid red;
+    /* outline: 3px solid red; */
     position: absolute;
     right: 0; /* the curl is on the bottom right */
     bottom: 0;
