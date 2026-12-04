@@ -5,7 +5,7 @@ const CONFIG = {
       { flat: "images/page2_flat.png", flick: "images/page2_flick.png" },
       { flat: "images/page3_flat.png", flick: "images/page3_flick.png" },
       { flat: "images/page4_flat.png", flick: "images/page4_flick.png", fade: true }, // fades into page 5
-      { flat: "images/page5_flat.png" } // last page doesn't have a flick
+      { flat: "images/page5_flat.PNG" } // last page doesn't have a flick
     ],
     flipGif: "images/rightpage.GIF", 
     flipDurationMs: 930,             // a little under one full GIF loop (12 frames x 80ms)
