@@ -1,0 +1,72 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #1b1714;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The stage keeps the image's proportions and fits inside the window */
+#stage {
+  --ratio: 16 / 9;   /* replaced by the real image ratio in index.js */
+  position: relative;
+  aspect-ratio: var(--ratio);
+  width: min(100vw, calc(100vh * var(--ratio)));
+}
+
+#scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Everything below is positioned in % of the image, so it scales with it */
+#nextBtn {
+  position: absolute;
+  right: 4%;
+  bottom: 5%;
+  padding: 0.5em 1.2em;
+  font-family: "Comic Sans MS", "Chalkboard SE", cursive;
+  font-size: clamp(14px, 1.8vw, 28px);
+  background-color: #893586;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#notebook {
+  position: absolute;
+  left: 40%;      /* move and resize these to cover the notebook in dialogue2 */
+  top: 60%;
+  width: 15%;
+  height: 20%;
+  cursor: pointer;
+  z-index: 10;
+  outline: 3px solid red;   /* temporary: delete once it's in the right place */
+}
+
+.hidden {
+  display: none !important;
+}
+
+#notebook {
+  position: absolute;
+  left: 63%;      /* move and resize to place the notebook where you want it */
+  top: 60%;
+  width: 6%;     /* the image scales to this width */
+  cursor: pointer;
+  z-index: 10;
+  transform: rotate(-70deg);
+}
+
+#notebook img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
