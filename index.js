@@ -1,7 +1,7 @@
 const scenes = [
   { name: "dialogue1",     image: "images/dialogue1.PNG" },
   { name: "dialogue2",     image: "images/dialogue2.PNG" },
-  { name: "computer_room", image: "images/computer_room.png" },
+  { name: "computer_room", image: "images/computer_room.PNG" },
   { name: "computer",      image: "images/computer.PNG" }
 ];
 
