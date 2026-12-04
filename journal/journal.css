@@ -66,14 +66,14 @@ body {
   #backBtn {
     position: absolute;
     right: 6%;
-    bottom: 4%;
+    top: 4%;
     padding: 0.5em 1.1em;
-    font-family: "Comic Sans MS", "Chalkboard SE", cursive;
-    font-size: clamp(14px, 1.8vw, 28px);
-    background-color: #893586;
-    color: white;
-    border: none;
-    border-radius: 8px;
+    font-size: clamp(16px, 2.2cqw, 32px);
+    text-decoration: none;
+    color: #2d1f7a;
+    background: #ddd6ff;
+    border: 0.15em solid #7f73d9;
+    border-radius: 999px;
     text-decoration: none;
     cursor: pointer;
     opacity: 0;

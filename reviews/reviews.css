@@ -85,3 +85,56 @@ html, body {
     height: 100%;
     width: auto;
 }
+
+.hidden {
+    display: none !important;
+  }
+  
+  /* Clickable area over the link inside the page art */
+  #linkBtn {
+    position: absolute;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 10;
+  }
+  
+  #linkBtn:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Back button on the error page - stays on screen while scrolling */
+  #errorBack {
+    display: none;
+    position: fixed;
+    left: 16px;
+    top: 16px;
+    padding: 0.5em 1.2em;
+    font-family: "Lexend", "Trebuchet MS", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2d1f7a;
+    background: #ddd6ff;
+    border: 3px solid #7f73d9;
+    border-radius: 999px;
+    cursor: pointer;
+    z-index: 20;
+  }
+  
+  #errorBack:hover {
+    background: #eee9ff;
+  }
+  
+  /* While the error page is showing, hide everything that belongs to the normal pages */
+  #stage.error #nav,
+  #stage.error #ratingBtn,
+  #stage.error #linkBtn,
+  #stage.error #closeBtn {
+    display: none;
+  }
+  
+  #stage.error #errorBack {
+    display: block;
+  }

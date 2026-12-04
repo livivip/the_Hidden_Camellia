@@ -30,12 +30,12 @@ body {
   right: 4%;
   bottom: 5%;
   padding: 0.5em 1.2em;
-  font-family: "Comic Sans MS", "Chalkboard SE", cursive;
-  font-size: clamp(14px, 1.8vw, 28px);
-  background-color: #893586;
-  color: white;
-  border: none;
-  border-radius: 8px;
+  font-size: clamp(16px, 2.2cqw, 32px);
+  text-decoration: none;
+  color: #2d1f7a;
+  background: #ddd6ff;
+  border: 0.15em solid #7f73d9;
+  border-radius: 999px;
   cursor: pointer;
   z-index: 10;
 }
@@ -69,4 +69,49 @@ body {
   display: block;
   width: 100%;
   height: auto;
+}
+
+#computer {
+  position: absolute;
+  left: 20%;
+  top: 53.4%;
+  width: 13%;
+  height: 17.8%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10;
+  /* outline: 3px solid red;   /* temporary: delete once it covers the computer */
+}
+
+#researchBtn {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  padding: 0.5em 1.4em;
+  font-size: clamp(16px, 2.2cqw, 32px);
+  text-decoration: none;
+  color: #2d1f7a;
+  background: #ddd6ff;
+  border: 0.15em solid #7f73d9;
+  border-radius: 999px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#researchBtn:hover {
+  background: #eee9ff;
+}
+
+#journalLink {
+  position: absolute;
+  right: 0%;       /* top right corner: move and resize to cover the journal */
+  top: 0%;
+  width: 14%;
+  height: 20%;
+  cursor: pointer;
+  z-index: 10;
+  /*outline: 3px solid red;   /* temporary: delete once it's in place */
 }
